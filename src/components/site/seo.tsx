@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 /* ------------------------------------------------------------------ */
 
 // بدون سلاش بالآخر
-export const SITE_URL = "https://uae-consumer.com";
+export const SITE_URL = "https://emiratehelpcenter.com";
 export const SITE_NAME = "اكتب هون اسم الموقع الحقيقي";
 const SITE_LOGO = `${SITE_URL}/logo1.png`;
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.jpg`; // 1200x630
